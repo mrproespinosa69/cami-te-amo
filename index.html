@@ -1,0 +1,1997 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>✨ Para mi Mary Jane Eterna: Cami ✨</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --rosa-brillante: #ff4d94;
+            --rojo-spider: #e62117;
+            --azul-spider: #0055cc;
+            --dorado: #ffd700;
+            --fondo-amor: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #ffd1ff 100%);
+        }
+
+        * { box-sizing: border-box; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+
+        body {
+            margin: 0; padding: 0;
+            background: var(--fondo-amor); background-attachment: fixed;
+            color: #4a001f; font-family: 'Montserrat', sans-serif;
+            overflow-x: hidden; text-align: center;
+        }
+
+        /* TÍTULOS CON LUCES LED CAMBIANTES */
+        .titulo-led {
+            font-size: 3.5rem;
+            font-weight: 900;
+            margin: 0;
+            background: linear-gradient(45deg, #ff0066, #ffd700, #ff0066, #00ffff, #ff0066);
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: ledColors 3s ease infinite, brilloLED 1.5s ease-in-out infinite alternate;
+            text-shadow: 0 0 30px rgba(255,0,102,0.5);
+            letter-spacing: 2px;
+            position: relative;
+            display: inline-block;
+            padding: 10px;
+        }
+        
+        .titulo-led::before {
+            content: '';
+            position: absolute;
+            top: -5px; left: -5px; right: -5px; bottom: -5px;
+            background: linear-gradient(45deg, #ff0066, #ffd700, #00ffff, #ff0066);
+            background-size: 400% 400%;
+            z-index: -1;
+            border-radius: 20px;
+            filter: blur(15px);
+            opacity: 0.7;
+            animation: ledColors 3s ease infinite;
+        }
+        
+        @keyframes ledColors {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        @keyframes brilloLED {
+            from { filter: brightness(1) drop-shadow(0 0 20px rgba(255,0,102,0.8)); }
+            to { filter: brightness(1.3) drop-shadow(0 0 40px rgba(255,215,0,1)); }
+        }
+
+        h2.titulo-seccion {
+            font-size: 2.2rem;
+            color: #ff0066;
+            text-shadow: 0 0 20px rgba(255,0,102,0.8), 0 0 40px rgba(255,215,0,0.5);
+            animation: pulseTitle 2s infinite;
+            position: relative;
+            display: inline-block;
+            padding: 10px 20px;
+            background: rgba(255,255,255,0.3);
+            border-radius: 50px;
+            border: 3px solid transparent;
+            background-clip: padding-box;
+            border-image: linear-gradient(45deg, #ff0066, #ffd700, #ff0066) 1;
+            border-radius: 50px;
+        }
+        
+        @keyframes pulseTitle {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        /* SECCIONES CON DECORACIÓN */
+        .section { 
+            padding: 40px 15px; 
+            margin: 20px auto; 
+            max-width: 95%; 
+            background: rgba(255, 255, 255, 0.5); 
+            backdrop-filter: blur(15px); 
+            border-radius: 30px; 
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1), inset 0 0 20px rgba(255,255,255,0.5); 
+            position: relative; 
+            overflow: hidden; 
+            border: 2px solid rgba(255,255,255,0.6);
+        }
+
+        .section::before {
+            content: '';
+            position: absolute;
+            top: -50%; left: -50%;
+            width: 200%; height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.4) 1px, transparent 1px);
+            background-size: 20px 20px;
+            opacity: 0.3;
+            pointer-events: none;
+        }
+
+        /* TEXTOS BONITOS ESTILO Burbuja */
+        .texto-grande { 
+            font-size: 1.2rem; 
+            line-height: 2; 
+            font-weight: 600; 
+            padding: 25px; 
+            color: #4a001f;
+            max-width: 800px;
+            margin: 20px auto;
+            background: rgba(255,255,255,0.7);
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1), inset 0 0 10px rgba(255,255,255,0.8);
+            border-left: 5px solid #ff0066;
+            border-right: 5px solid #ffd700;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .texto-grande::before {
+            content: '"';
+            position: absolute;
+            top: -20px; left: 10px;
+            font-size: 100px;
+            color: rgba(255,0,102,0.1);
+            font-family: serif;
+        }
+
+        /* FOTOS CON EFECTOS ESPECIALES */
+        .fotos-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 25px 0;
+            padding: 20px;
+            background: rgba(255,255,255,0.3);
+            border-radius: 20px;
+        }
+        
+        .foto-magica {
+            width: 150px;
+            height: 150px;
+            border-radius: 20px;
+            object-fit: cover;
+            border: 5px solid white;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .foto-magica:hover, .foto-magica:active {
+            transform: scale(1.2) rotate(5deg);
+            box-shadow: 0 0 40px #ff0066, 0 0 80px #ffd700;
+            border-color: #ffd700;
+            z-index: 10;
+        }
+        
+        .foto-magica::after {
+            content: '✨';
+            position: absolute;
+            top: 50%; left: 50%;
+            transform: translate(-50%, -50%) scale(0);
+            font-size: 3rem;
+            opacity: 0;
+            transition: all 0.3s;
+            pointer-events: none;
+        }
+        
+        .foto-magica:hover::after {
+            transform: translate(-50%, -50%) scale(1);
+            opacity: 1;
+        }
+
+        /* AUDIO PLAYER MEJORADO */
+        .audio-player {
+            background: linear-gradient(135deg, rgba(255,0,102,0.95), rgba(204,0,82,0.95));
+            border-radius: 50px;
+            padding: 20px 30px;
+            margin: 25px auto;
+            max-width: 550px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            box-shadow: 0 15px 40px rgba(255,0,102,0.5), inset 0 0 20px rgba(255,255,255,0.2);
+            border: 3px solid rgba(255,255,255,0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .audio-player::before {
+            content: '';
+            position: absolute;
+            top: -50%; left: -50%;
+            width: 200%; height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255,255,255,0.3), transparent);
+            transform: rotate(45deg);
+            animation: shine 3s infinite;
+        }
+        
+        @keyframes shine {
+            0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+            100% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+        }
+        
+        .play-btn, .pause-btn-audio {
+            width: 60px; height: 60px;
+            border-radius: 50%; background: white; border: none;
+            color: #ff0066; font-size: 1.8rem; cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            transition: all 0.3s;
+            z-index: 2;
+            display: flex; align-items: center; justify-content: center;
+        }
+        
+        .play-btn:hover, .pause-btn-audio:hover { transform: scale(1.1); box-shadow: 0 0 30px rgba(255,215,0,0.8); }
+        
+        .pause-btn-audio { display: none; background: #ffd700; color: #333; }
+
+        /* SPIDER-MAN SECTION ESPECIAL */
+        .spider-card { 
+            background: linear-gradient(135deg, rgba(0,0,0,0.95), rgba(20,0,0,0.95)); 
+            color: white; 
+            border: 4px solid var(--rojo-spider); 
+            box-shadow: 0 0 50px rgba(230, 33, 23, 0.8), inset 0 0 50px rgba(230,33,23,0.1); 
+        }
+        
+        .spider-card h2 { color: var(--rojo-spider); text-shadow: 0 0 30px var(--dorado), 0 0 60px var(--rojo-spider); }
+        
+        .telarana-svg { position: absolute; width: 200px; height: 200px; opacity: 0.6; filter: drop-shadow(0 0 10px #e62117); }
+
+        /* GATO ULTRA DETALLADO */
+        .gato-container {
+            position: relative;
+            width: 400px;
+            height: 400px;
+            margin: 30px auto;
+            background: linear-gradient(135deg, #fff5f7, #ffeef2);
+            border-radius: 30px;
+            border: 6px solid #5d4037;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.3), inset 0 0 30px rgba(255,255,255,0.8);
+            overflow: hidden;
+        }
+        
+        #canvasGato { border-radius: 24px; cursor: pointer; }
+
+        /* CORAZÓN CON LUCES LED */
+        #corazon-nombres-area { 
+            min-height: 600px; 
+            position: relative; 
+            margin-top: 30px;
+            background: rgba(0,0,0,0.8);
+            border-radius: 30px;
+            padding: 30px;
+            box-shadow: inset 0 0 50px rgba(255,0,102,0.2);
+            overflow: hidden;
+            border: 3px solid #ff0066;
+        }
+        
+        #corazon-nombres-area::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: radial-gradient(circle at 50% 50%, rgba(255,0,102,0.2), transparent);
+            pointer-events: none;
+        }
+        
+        .led-corazon {
+            position: absolute;
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background: #ff0066;
+            box-shadow: 0 0 20px #ff0066, 0 0 40px #ff0066;
+            animation: ledBlink 1s infinite alternate;
+        }
+        
+        @keyframes ledBlink {
+            from { opacity: 0.4; transform: scale(0.8); }
+            to { opacity: 1; transform: scale(1.2); box-shadow: 0 0 30px #ffd700, 0 0 60px #ff0066; }
+        }
+        
+        .letra-corazon {
+            font-size: 2.2rem;
+            font-weight: 900;
+            position: absolute;
+            color: #fff;
+            text-shadow: 0 0 20px #ff0066, 0 0 40px #ff0066;
+            background: rgba(255,0,102,0.8);
+            padding: 8px 15px;
+            border-radius: 15px;
+            border: 3px solid #ffd700;
+            box-shadow: 0 0 30px rgba(255,0,102,0.8);
+            opacity: 0;
+            transform: scale(0) rotate(-180deg);
+            transition: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            z-index: 10;
+        }
+        
+        .letra-corazon.visible {
+            opacity: 1;
+            transform: scale(1) rotate(0deg);
+            animation: floatLetter 3s ease-in-out infinite;
+        }
+        
+        @keyframes floatLetter {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* HERRAMIENTAS ETIQUETADAS */
+        .tools-container {
+            background: rgba(255,255,255,0.95);
+            border-radius: 25px;
+            padding: 25px;
+            margin: 20px auto;
+            max-width: 95%;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            border: 2px solid rgba(255,0,102,0.2);
+        }
+        
+        .tool-group {
+            margin: 15px 0;
+            padding: 15px;
+            background: linear-gradient(135deg, rgba(255,0,102,0.1), rgba(255,215,0,0.1));
+            border-radius: 20px;
+            border: 2px dashed rgba(255,0,102,0.3);
+        }
+        
+        .tool-label {
+            font-weight: 900;
+            color: #ff0066;
+            display: block;
+            margin-bottom: 12px;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 0 0 10px rgba(255,0,102,0.3);
+        }
+
+        /* BOTONES ESTILO LED */
+        .btn-led {
+            background: linear-gradient(135deg, #ff0066, #cc0052);
+            color: white; border: none; padding: 15px 35px;
+            border-radius: 50px; font-size: 1.1rem; font-weight: bold;
+            cursor: pointer; margin: 8px;
+            box-shadow: 0 5px 20px rgba(255,0,102,0.4), 0 0 20px rgba(255,0,102,0.4);
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn-led::before {
+            content: '';
+            position: absolute;
+            top: 0; left: -100%;
+            width: 100%; height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+            transition: 0.5s;
+        }
+        
+        .btn-led:hover::before { left: 100%; }
+        .btn-led:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(255,0,102,0.6), 0 0 40px rgba(255,215,0,0.5); }
+        
+        .btn-led.success { background: linear-gradient(135deg, #00c853, #009624); box-shadow: 0 5px 20px rgba(0,200,83,0.4); }
+        .btn-led.secondary { background: linear-gradient(135deg, #ff9100, #ff6d00); box-shadow: 0 5px 20px rgba(255,145,0,0.4); }
+
+        /* LIGHTBOX PARA IMÁGENES */
+        .lightbox {
+            display: none;
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0,0,0,0.95);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            padding: 20px;
+        }
+        
+        .lightbox.active { display: flex; animation: fadeIn 0.3s; }
+        
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        
+        .lightbox-img {
+            max-width: 90%;
+            max-height: 70vh;
+            border-radius: 20px;
+            box-shadow: 0 0 60px rgba(255,0,102,0.5);
+            border: 5px solid white;
+            animation: scaleIn 0.3s;
+        }
+        
+        @keyframes scaleIn { from { transform: scale(0.8); } to { transform: scale(1); } }
+        
+        .lightbox-msg {
+            color: #ffd700;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-top: 20px;
+            text-shadow: 0 0 20px rgba(255,215,0,0.8);
+            text-align: center;
+            padding: 15px;
+            background: rgba(255,0,102,0.3);
+            border-radius: 15px;
+            max-width: 80%;
+        }
+        
+        .lightbox-close {
+            position: absolute;
+            top: 20px; right: 20px;
+            background: #ff0066;
+            color: white;
+            border: none;
+            width: 50px; height: 50px;
+            border-radius: 50%;
+            font-size: 1.5rem;
+            cursor: pointer;
+            box-shadow: 0 0 20px rgba(255,0,102,0.8);
+            z-index: 1001;
+        }
+
+        /* BRILLITOS DECORATIVOS MÓVILES */
+        .brillito {
+            position: fixed;
+            pointer-events: none;
+            z-index: 9999;
+            animation: floatBrillito 4s linear forwards;
+            font-size: 1.5rem;
+        }
+        
+        @keyframes floatBrillito {
+            0% { transform: translateY(0) scale(0) rotate(0deg); opacity: 0; }
+            10% { transform: scale(1); opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateY(-100px) scale(0) rotate(360deg); opacity: 0; }
+        }
+
+        /* JUEGO MEJORADO */
+        #game-area { 
+            width: 100%; height: 60vh; 
+            background: linear-gradient(135deg, #1a1a2e, #0f0f23); 
+            border-radius: 25px; border: 5px solid var(--rosa-brillante); 
+            position: relative; overflow: hidden; touch-action: none;
+            box-shadow: inset 0 0 50px rgba(255,0,102,0.2), 0 0 30px rgba(255,0,102,0.3);
+        }
+        
+        #basket { 
+            width: 90px; height: 80px; 
+            background: linear-gradient(135deg, #8e24aa, #6a1b9a); 
+            position: absolute; bottom: 20px; left: 50%; 
+            transform: translateX(-50%); 
+            border-radius: 15px 15px 35px 35px; 
+            border: 4px solid white;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 40px; cursor: grab; touch-action: none;
+            box-shadow: 0 0 30px rgba(142, 36, 170, 0.6);
+            z-index: 100;
+            transition: transform 0.1s;
+        }
+        
+        #basket:active { cursor: grabbing; transform: translateX(-50%) scale(1.1); }
+
+        /* ZONA DE FOTOS CLARA */
+        .drop-zone-magica {
+            border: 4px dashed #ff0066;
+            border-radius: 30px;
+            padding: 50px 20px;
+            background: linear-gradient(135deg, rgba(255,255,255,0.9), rgba(255,240,245,0.9));
+            margin: 30px auto;
+            max-width: 90%;
+            position: relative;
+            transition: all 0.3s;
+            box-shadow: inset 0 0 30px rgba(255,0,102,0.1);
+        }
+        
+        .drop-zone-magica.dragover {
+            background: rgba(255, 0, 102, 0.2);
+            border-color: #ffd700;
+            transform: scale(1.02);
+            box-shadow: inset 0 0 50px rgba(255,0,102,0.3), 0 0 30px rgba(255,0,102,0.3);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 600px) {
+            .titulo-led { font-size: 2.2rem; }
+            h2.titulo-seccion { font-size: 1.6rem; }
+            .letra-corazon { font-size: 1.5rem; padding: 5px 10px; }
+            .gato-container { width: 320px; height: 320px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- SISTEMA DE SONIDO GLOBAL -->
+    <script>
+        const audioContext = new (window.AudioContext || window.webkitAudioContext)();
+        
+        function playSound(type) {
+            const oscillator = audioContext.createOscillator();
+            const gainNode = audioContext.createGain();
+            oscillator.connect(gainNode);
+            gainNode.connect(audioContext.destination);
+            
+            switch(type) {
+                case 'hover':
+                    oscillator.frequency.value = 800;
+                    gainNode.gain.setValueAtTime(0.1, audioContext.currentTime);
+                    gainNode.gain.exponentialRampToValueAtTime(0.01, audioContext.currentTime + 0.1);
+                    oscillator.start(audioContext.currentTime);
+                    oscillator.stop(audioContext.currentTime + 0.1);
+                    break;
+                case 'click':
+                    oscillator.frequency.value = 1200;
+                    gainNode.gain.setValueAtTime(0.2, audioContext.currentTime);
+                    gainNode.gain.exponentialRampToValueAtTime(0.01, audioContext.currentTime + 0.15);
+                    oscillator.start(audioContext.currentTime);
+                    oscillator.stop(audioContext.currentTime + 0.15);
+                    break;
+                case 'magic':
+                    // Arpegio mágico
+                    [523.25, 659.25, 783.99, 1046.50].forEach((freq, i) => {
+                        const osc = audioContext.createOscillator();
+                        const gain = audioContext.createGain();
+                        osc.connect(gain);
+                        gain.connect(audioContext.destination);
+                        osc.frequency.value = freq;
+                        gain.gain.setValueAtTime(0.2, audioContext.currentTime + i * 0.1);
+                        gain.gain.exponentialRampToValueAtTime(0.01, audioContext.currentTime + i * 0.1 + 0.3);
+                        osc.start(audioContext.currentTime + i * 0.1);
+                        osc.stop(audioContext.currentTime + i * 0.1 + 0.3);
+                    });
+                    break;
+                case 'love':
+                    // Sonido de corazón
+                    oscillator.frequency.value = 400;
+                    gainNode.gain.setValueAtTime(0.3, audioContext.currentTime);
+                    gainNode.gain.exponentialRampToValueAtTime(0.01, audioContext.currentTime + 0.5);
+                    oscillator.type = 'sine';
+                    oscillator.start(audioContext.currentTime);
+                    oscillator.stop(audioContext.currentTime + 0.5);
+                    break;
+            }
+        }
+        
+        // Mensajes aleatorios para fotos
+        const mensajesFotos = [
+            "💖 Eres lo más hermoso del universo",
+            "🕷️ Mi Mary Jane favorita",
+            "✨ Un momento mágico contigo",
+            "🌸 Te amo más que ayer, menos que mañana",
+            "💕 Contigo todo es mejor",
+            "🎨 Mi obra de arte favorita",
+            "🎵 Nuestra canción favorita",
+            "💌 Mi corazón es tuyo"
+        ];
+        
+        function crearBrillitos(x, y) {
+            for (let i = 0; i < 8; i++) {
+                const brillito = document.createElement('div');
+                brillito.className = 'brillito';
+                brillito.innerText = ['✨', '💖', '💕', '💫'][Math.floor(Math.random() * 4)];
+                brillito.style.left = (x + Math.random() * 40 - 20) + 'px';
+                brillito.style.top = (y + Math.random() * 40 - 20) + 'px';
+                document.body.appendChild(brillito);
+                setTimeout(() => brillito.remove(), 4000);
+            }
+        }
+        
+        // Lightbox functions
+        function openLightbox(src, mensaje) {
+            playSound('love');
+            document.getElementById('lightbox-img').src = src;
+            document.getElementById('lightbox-msg').innerText = mensaje;
+            document.getElementById('lightbox').classList.add('active');
+            crearBrillitos(window.innerWidth/2, window.innerHeight/2);
+        }
+        
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('active');
+        }
+    </script>
+
+    <!-- LIGHTBOX -->
+    <div id="lightbox" class="lightbox" onclick="if(event.target === this) closeLightbox()">
+        <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+        <img id="lightbox-img" class="lightbox-img" src="">
+        <div id="lightbox-msg" class="lightbox-msg"></div>
+    </div>
+
+    <!-- SECCIÓN 1: CAMILA (3 FOTOS) -->
+    <div class="section">
+        <h1 class="titulo-led">💖 CAMILA 💖</h1>
+        
+        <div class="fotos-container">
+            <img src="foto1.jpg" alt="Cami 1" class="foto-magica" onerror="this.style.display='none'" onclick="openLightbox(this.src, mensajesFotos[0]); playSound('click'); crearBrillitos(event.clientX, event.clientY)" onmouseenter="playSound('hover')">
+            <img src="foto2.jpg" alt="Cami 2" class="foto-magica" onerror="this.style.display='none'" onclick="openLightbox(this.src, mensajesFotos[1]); playSound('click'); crearBrillitos(event.clientX, event.clientY)" onmouseenter="playSound('hover')">
+            <img src="foto3.jpg" alt="Cami 3" class="foto-magica" onerror="this.style.display='none'" onclick="openLightbox(this.src, mensajesFotos[2]); playSound('click'); crearBrillitos(event.clientX, event.clientY)" onmouseenter="playSound('hover')">
+        </div>
+        
+        <div class="texto-grande">
+            Para ti, mi Cami: La verdad es que quiero que esto que tenemos dure para siempre, hasta el fin del universo. Te amo 3 mil millones. Espero que mi físico nunca afecte nuestra relación; yo tengo un buen corazón solo para ti y no pienso dejarte nunca.
+        </div>
+        
+        <div class="audio-player">
+            <button class="play-btn" id="btnPlay1" onclick="toggleAudio('audio1', 'btnPlay1', 'btnPause1')">▶</button>
+            <button class="pause-btn-audio" id="btnPause1" onclick="toggleAudio('audio1', 'btnPlay1', 'btnPause1')">⏸</button>
+            <div style="flex: 1; text-align: left; color: white; z-index: 2;">
+                <div style="font-weight: 900; font-size: 1.1rem;">Nuestra Historia de Amor</div>
+                <div style="font-size: 0.9rem; opacity: 0.9;">Para mi Cami eterna</div>
+            </div>
+            <div class="progress-container" onclick="seekAudio(event, 'audio1')">
+                <div class="progress-audio" id="progress-audio1"></div>
+            </div>
+        </div>
+        <audio id="audio1" src="cancion_inicio.mp3" ontimeupdate="updateProgress('audio1')" onended="onAudioEnd('btnPlay1', 'btnPause1')"></audio>
+    </div>
+
+    <!-- SECCIÓN 2: NUESTRA SALIDA (2 FOTOS) -->
+    <div class="section">
+        <h2 class="titulo-seccion">✨ Nuestra Salida Mágica ✨</h2>
+        
+        <div class="fotos-container">
+            <img src="salida1.jpg" alt="Salida 1" class="foto-magica" onerror="this.style.display='none'" onclick="openLightbox(this.src, mensajesFotos[3]); playSound('click'); crearBrillitos(event.clientX, event.clientY)" onmouseenter="playSound('hover')">
+            <img src="salida2.jpg" alt="Salida 2" class="foto-magica" onerror="this.style.display='none'" onclick="openLightbox(this.src, mensajesFotos[4]); playSound('click'); crearBrillitos(event.clientX, event.clientY)" onmouseenter="playSound('hover')">
+        </div>
+        
+        <div class="texto-grande">
+            Eres el amor de mi vida, gracias por todo. Nuestra salida me hizo sentir increíblemente bien; caminar agarrados de la mano fue lo mejor de mi día, y aunque nos sudaran las manos (jaja), aprecio mucho que no me soltaras. Gracias por los regalitos, los valoro más de lo que imaginas.
+        </div>
+        
+        <div class="audio-player">
+            <button class="play-btn" id="btnPlay2" onclick="toggleAudio('audio2', 'btnPlay2', 'btnPause2')">▶</button>
+            <button class="pause-btn-audio" id="btnPause2" onclick="toggleAudio('audio2', 'btnPlay2', 'btnPause2')">⏸</button>
+            <div style="flex: 1; text-align: left; color: white; z-index: 2;">
+                <div style="font-weight: 900; font-size: 1.1rem;">El Mejor Día</div>
+                <div style="font-size: 0.9rem; opacity: 0.9;">Nuestro primer recuerdo</div>
+            </div>
+            <div class="progress-container" onclick="seekAudio(event, 'audio2')">
+                <div class="progress-audio" id="progress-audio2"></div>
+            </div>
+        </div>
+        <audio id="audio2" src="cancion_salida.mp3" ontimeupdate="updateProgress('audio2')" onended="onAudioEnd('btnPlay2', 'btnPause2')"></audio>
+    </div>
+
+    <!-- SECCIÓN 3: SPIDER-MAN (3 FOTOS) -->
+    <div class="section spider-card">
+        <svg class="telarana-svg" style="top: -20px; right: -20px; transform: rotate(90deg);">
+            <path d="M100,0 L0,0 M100,0 L0,30 M100,0 L0,60" stroke="#e62117" stroke-width="3" fill="none"/>
+            <circle cx="100" cy="0" r="6" fill="#e62117"/>
+        </svg>
+        
+        <h2 class="titulo-seccion">🕷️ Mi Mary Jane 🕷️</h2>
+        
+        <div class="fotos-container">
+            <img src="spider1.jpg" alt="Spider 1" class="foto-magica" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22150%22 height=%22150%22><rect fill=%22%23333%22 width=%22150%22 height=%22150%22/><text x=%2275%22 y=%2280%22 text-anchor=%22middle%22 fill=%22%23e62117%22 font-size=%2260%22>🕷️</text></svg>'" onclick="openLightbox(this.src, mensajesFotos[5]); playSound('click'); crearBrillitos(event.clientX, event.clientY)" onmouseenter="playSound('hover')">
+            <img src="spider2.jpg" alt="Spider 2" class="foto-magica" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22150%22 height=%22150%22><rect fill=%22%23333%22 width=%22150%22 height=%22150%22/><text x=%2275%22 y=%2280%22 text-anchor=%22middle%22 fill=%22%23e62117%22 font-size=%2260%22>🕸️</text></svg>'" onclick="openLightbox(this.src, mensajesFotos[6]); playSound('click'); crearBrillitos(event.clientX, event.clientY)" onmouseenter="playSound('hover')">
+            <img src="spider3.jpg" alt="Spider 3" class="foto-magica" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22150%22 height=%22150%22><rect fill=%22%23333%22 width=%22150%22 height=%22150%22/><text x=%2275%22 y=%2280%22 text-anchor=%22middle%22 fill=%22%23e62117%22 font-size=%2260%22>🕷️</text></svg>'" onclick="openLightbox(this.src, mensajesFotos[7]); playSound('click'); crearBrillitos(event.clientX, event.clientY)" onmouseenter="playSound('hover')">
+        </div>
+        
+        <div class="texto-grande" style="color: #fff; background: rgba(0,0,0,0.6); border-color: #e62117;">
+            Amor, eres mi Mary Jane y yo soy tu Peter Parker. Pienso en cómo Peter, aunque todos lo ignoraran, encontró en MJ a esa persona especial que lo veía de verdad. Aunque él tuviera que salvar al mundo, ella era su único pensamiento. Ella se mantuvo con él a pesar de sus ocupaciones, y no le importó que fuera el 'nerd' del salón; solo le importaba que Peter estuviera bien. Gracias por ser la Mary Jane de mi Peter Parker.
+        </div>
+        
+        <div class="audio-player" style="background: linear-gradient(135deg, rgba(230,33,23,0.95), rgba(180,20,10,0.95));">
+            <button class="play-btn" id="btnPlay3" onclick="toggleAudio('audio3', 'btnPlay3', 'btnPause3')">▶</button>
+            <button class="pause-btn-audio" id="btnPause3" onclick="toggleAudio('audio3', 'btnPlay3', 'btnPause3')">⏸</button>
+            <div style="flex: 1; text-align: left; color: white; z-index: 2;">
+                <div style="font-weight: 900; font-size: 1.1rem;">Spider-Man Love Theme</div>
+                <div style="font-size: 0.9rem; opacity: 0.9;">Nuestra película favorita</div>
+            </div>
+            <div class="progress-container" onclick="seekAudio(event, 'audio3')">
+                <div class="progress-audio" id="progress-audio3"></div>
+            </div>
+        </div>
+        <audio id="audio3" src="cancion_spider.mp3" ontimeupdate="updateProgress('audio3')" onended="onAudioEnd('btnPlay3', 'btnPause3')"></audio>
+    </div>
+
+    <!-- SECCIÓN: LO QUE ERES PARA MÍ (3 FOTOS) -->
+    <div class="section">
+        <h2 class="titulo-seccion">❤️ Lo Que Eres Para Mí ❤️</h2>
+        
+        <div class="fotos-container">
+            <img src="momentos1.jpg" alt="Momentos 1" class="foto-magica" onerror="this.style.display='none'" onclick="openLightbox(this.src, 'Eres mi todo'); playSound('click'); crearBrillitos(event.clientX, event.clientY)" onmouseenter="playSound('hover')">
+            <img src="momentos2.jpg" alt="Momentos 2" class="foto-magica" onerror="this.style.display='none'" onclick="openLightbox(this.src, 'Mi razón de sonreír'); playSound('click'); crearBrillitos(event.clientX, event.clientY)" onmouseenter="playSound('hover')">
+            <img src="momentos3.jpg" alt="Momentos 3" class="foto-magica" onerror="this.style.display='none'" onclick="openLightbox(this.src, 'Por siempre juntos'); playSound('click'); crearBrillitos(event.clientX, event.clientY)" onmouseenter="playSound('hover')">
+        </div>
+        
+        <div class="texto-grande">
+            Eres una niña linda, no eres una mala amiga, eres la amiga que todos necesitan. No eres una mala hija, eres la mejor hija que pudo tener tu mamá. No eres infantil, solo eres una chica con alma de niña. No eres una mala persona, eres un ejemplo a seguir. Eres lo mejor que me ha pasado en mi maldita vida. Por favor, nunca te vayas.
+        </div>
+    </div>
+
+    <!-- GATO ULTRA DETALLADO CON SONIDO -->
+    <div class="section">
+        <h2 class="titulo-seccion">🎨 Nuestro Gato Mágico 🐱✨</h2>
+        <p style="color: #666; font-weight: bold; font-size: 1.1rem;">Diseño detallado con formas geométricas + Sonidos</p>
+        
+        <div class="gato-container">
+            <canvas id="canvasGato" width="400" height="400" onclick="playSound('magic'); crearBrillitos(event.clientX, event.clientY)"></canvas>
+        </div>
+        
+        <div style="margin-top: 20px;">
+            <button class="btn-led" onclick="dibujarGatoDetallado(); playSound('magic')">✨ Dibujar Gato Mágico</button>
+            <button class="btn-led secondary" onclick="dibujarHeladoDetallado(); playSound('magic')">🍦 Agregar Helado</button>
+            <button class="btn-led" onclick="animarGato(); playSound('love')">💕 Animar</button>
+            <button class="btn-led secondary" onclick="limpiarGato()">🗑️ Limpiar</button>
+            <button class="btn-led success" onclick="guardarGato(); playSound('magic')">💾 Guardar Dibujo</button>
+        </div>
+        
+        <p id="gatoMensaje" style="display: none; color: #ff0066; font-weight: bold; margin-top: 15px; font-size: 1.3rem; animation: pulseTitle 2s infinite;">
+            ¡Como el helado de tu corazón! 🍦❤️
+        </p>
+    </div>
+
+    <!-- CORAZÓN CON LUCES LED -->
+    <div class="section">
+        <h2 class="titulo-seccion">💕 Nuestros Nombres en Luces LED 💕</h2>
+        <p style="color: #666; font-weight: bold;">Corazón perfecto con efectos de luces navideñas</p>
+        <button class="btn-led" onclick="formarCorazonLED(); playSound('magic')" style="font-size: 1.3rem; padding: 18px 40px;">✨ ENCENDER LUCES ✨</button>
+        <div id="corazon-nombres-area"></div>
+    </div>
+
+    <!-- REINA PEPIADA -->
+    <div class="section">
+        <h2 class="titulo-seccion">🎵 Reina Pepiada 🎵</h2>
+        <div style="background: linear-gradient(135deg, #1a1a2e, #16213e); border-radius: 25px; padding: 30px; max-width: 600px; margin: 0 auto; border: 3px solid #ff0066; box-shadow: 0 0 30px rgba(255,0,102,0.3);">
+            <div id="lyricsDisplay" style="font-size: 1.4rem; font-weight: 700; color: #fff; min-height: 80px; text-shadow: 0 0 20px rgba(255,0,102,0.8); display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                Presiona ▶ INICIAR para la magia
+            </div>
+            <div>
+                <button class="btn-led" id="btnPlayReina" onclick="iniciarReina()">▶ INICIAR</button>
+                <button class="btn-led secondary" id="btnPauseReina" onclick="pausarReina()" style="display: none;">⏸ PAUSAR</button>
+            </div>
+        </div>
+        <audio id="audioReina" src="reina_pepiada.mp3" ontimeupdate="updateLyrics()" onended="terminarReina()"></audio>
+    </div>
+
+    <!-- ESTUDIO DE FLORES -->
+    <div class="section">
+        <h2 class="titulo-seccion">🌸 Dibuja la Flor Que Me Pedirás 🌸</h2>
+        <p style="color: #ff0066; font-weight: bold; font-size: 1.1rem; background: rgba(255,255,255,0.5); padding: 10px; border-radius: 15px; display: inline-block;">
+            "Dibuja la flor que te gustaría que te regale y mándamela" 💐
+        </p>
+        
+        <canvas id="canvasFlor" width="400" height="400" style="background: white; border-radius: 25px; border: 5px solid #ff0066; box-shadow: 0 10px 30px rgba(0,0,0,0.2); margin: 20px auto; display: block;"></canvas>
+        
+        <div class="tools-container">
+            <div class="tool-group">
+                <span class="tool-label">🎨 Paleta de Colores:</span>
+                <button class="color-btn active" style="background: #ff0066;" onclick="setFlorColor('#ff0066', this)" title="Rosa Amor"></button>
+                <button class="color-btn" style="background: #e62117;" onclick="setFlorColor('#e62117', this)" title="Rojo Pasión"></button>
+                <button class="color-btn" style="background: #ffd700;" onclick="setFlorColor('#ffd700', this)" title="Amarillo Sol"></button>
+                <button class="color-btn" style="background: #9370db;" onclick="setFlorColor('#9370db', this)" title="Púrpura Real"></button>
+                <button class="color-btn" style="background: #00ced1;" onclick="setFlorColor('#00ced1', this)" title="Turquesa"></button>
+                <button class="color-btn" style="background: #32cd32;" onclick="setFlorColor('#32cd32', this)" title="Verde Hoja"></button>
+                <button class="color-btn" style="background: #ff69b4;" onclick="setFlorColor('#ff69b4', this)" title="Rosa Fuerte"></button>
+                <button class="color-btn" style="background: #000;" onclick="setFlorColor('#000', this)" title="Negro"></button>
+            </div>
+
+            <div class="tool-group">
+                <span class="tool-label">🔷 Formas Rápidas:</span>
+                <button class="btn-led" onclick="generarRosa(); playSound('magic')">🌹 Rosa Completa</button>
+                <button class="btn-led" onclick="generarGirasol(); playSound('magic')">🌻 Girasol</button>
+                <button class="btn-led secondary" onclick="generarTallo(); playSound('magic')">🌿 Tallo</button>
+            </div>
+
+            <div class="tool-group">
+                <span class="tool-label">⚙️ Controles:</span>
+                <label style="font-weight: bold; color: #333; font-size: 1.1rem;">Tamaño pincel: <span id="florSizeVal">8</span>px</label>
+                <input type="range" min="1" max="50" value="8" onchange="setFlorSize(this.value)" style="width: 250px; margin: 10px;">
+                <br>
+                <button class="btn-led secondary" onclick="limpiarFlor()">🗑️ Nuevo Lienzo</button>
+                <button class="btn-led success" onclick="guardarFlor(); playSound('magic')">💾 Enviar Flor</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ESTUDIO DE CORAZONES -->
+    <div class="section">
+        <h2 class="titulo-seccion">💕 Dibuja Nuestros Corazones Unidos 💕</h2>
+        <p style="color: #ff0066; font-weight: bold; font-size: 1.1rem; background: rgba(255,255,255,0.5); padding: 10px; border-radius: 15px; display: inline-block;">
+            "Dibuja nuestros dos corazones unidos y mándamelo" 💑
+        </p>
+        
+        <canvas id="canvasDraw" width="500" height="400" style="background: white; border-radius: 25px; border: 5px solid #ff0066; box-shadow: 0 10px 30px rgba(0,0,0,0.2); margin: 20px auto; display: block;"></canvas>
+        
+        <div class="tools-container">
+            <div class="tool-group">
+                <span class="tool-label">🎨 Colores de Amor:</span>
+                <button class="color-btn active" style="background: #ff0066;" onclick="setDrawColor('#ff0066', this)"></button>
+                <button class="color-btn" style="background: #e62117;" onclick="setDrawColor('#e62117', this)"></button>
+                <button class="color-btn" style="background: #ffd700;" onclick="setDrawColor('#ffd700', this)"></button>
+                <button class="color-btn" style="background: #9370db;" onclick="setDrawColor('#9370db', this)"></button>
+                <button class="color-btn" style="background: #fff; border: 2px solid #ccc;" onclick="setDrawColor('#fff', this)" title="Borrador"></button>
+            </div>
+
+            <div class="tool-group">
+                <span class="tool-label">📐 Plantillas de Amor:</span>
+                <button class="btn-led" onclick="templateDosCorazones(); playSound('love')">💕 Dos Corazones</button>
+                <button class="btn-led" onclick="templateCorazonFlechado(); playSound('love')">💘 Con Flecha</button>
+                <button class="btn-led" onclick="templateInfinito(); playSound('love')">∞ Infinito</button>
+            </div>
+
+            <div class="tool-group">
+                <span class="tool-label">⚙️ Ajustes:</span>
+                <label style="font-weight: bold; color: #333;">Grosor: <span id="drawSizeVal">5</span>px</label>
+                <input type="range" min="1" max="50" value="5" onchange="setDrawSize(this.value)" style="width: 250px; margin: 10px;">
+                <br>
+                <button class="btn-led secondary" onclick="clearDraw()">🗑️ Borrar</button>
+                <button class="btn-led success" onclick="guardarDibujo(); playSound('magic')">💾 Enviar Dibujo</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ZONA DE FOTOS -->
+    <div class="section">
+        <h2 class="titulo-seccion">📸 Nuestros Momentos Especiales 📸</h2>
+        
+        <div class="drop-zone-magica" id="dropZone" onclick="document.getElementById('fileInput').click()">
+            <div style="font-size: 5rem; margin-bottom: 15px;">💝📸💝</div>
+            <div style="font-size: 1.4rem; color: #ff0066; font-weight: 900; margin-bottom: 10px;">
+                Pon momentos o las fotos favoritas de mi
+            </div>
+            <div style="font-size: 1.1rem; color: #666; margin: 15px 0;">
+                Toca aquí o arrastra fotos para subirlas<br>
+                <span style="color: #ff0066; font-weight: bold;">Acepta imágenes y videos</span>
+            </div>
+            <div style="background: linear-gradient(135deg, #ffd700, #ff0066); color: white; padding: 15px 30px; border-radius: 50px; display: inline-block; margin-top: 15px; font-weight: bold; font-size: 1.1rem; box-shadow: 0 5px 20px rgba(0,0,0,0.2);">
+                📧 Se enviará a: mrproespinosa69@gmail.com
+            </div>
+            
+            <input type="file" id="fileInput" accept="image/*,video/*" multiple style="display: none;" onchange="handleFiles(event)">
+            <div id="previewContainer" style="display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; margin-top: 25px;"></div>
+            
+            <button class="btn-led success" onclick="enviarCorreo(); playSound('magic')" id="btnEnviar" style="display: none; margin-top: 25px; font-size: 1.2rem; padding: 18px 40px;">
+                📧 Enviar a mi Gmail
+            </button>
+        </div>
+    </div>
+
+    <!-- JUEGO -->
+    <div class="section" style="margin-bottom: 100px;">
+        <h2 class="titulo-seccion">🎮 Atrapa Gatitos 🐱💣</h2>
+        <p style="color: #ff0066; font-weight: bold; font-size: 1.1rem;">
+            ¡Arrastra la canasta con tu dedo! Toca la canasta y muévela
+        </p>
+        
+        <div style="display: flex; justify-content: center; gap: 15px; margin: 20px 0;">
+            <button class="btn-led" onclick="iniciarJuego(); playSound('magic')" id="btnIniciar" style="font-size: 1.2rem;">▶ INICIAR</button>
+            <button class="btn-led secondary" onclick="pausarJuego()" id="btnPausar" style="display: none; font-size: 1.2rem;">⏸ PAUSAR</button>
+            <button class="btn-led" onclick="reiniciarJuego()" style="background: linear-gradient(135deg, #f44336, #d32f2f); font-size: 1.2rem;">🔄 REINICIAR</button>
+        </div>
+        
+        <div id="game-area">
+            <div style="position: absolute; top: 15px; left: 15px; background: rgba(255,0,102,0.95); color: white; padding: 15px 25px; border-radius: 25px; font-weight: bold; z-index: 50; font-size: 1.2rem; border: 3px solid white; box-shadow: 0 5px 15px rgba(0,0,0,0.3);">
+                🐱: <span id="score">0</span>/10 | 💣: <span id="bombHits">0</span>
+            </div>
+            <div style="position: absolute; top: 15px; right: 15px; font-size: 2rem; z-index: 50; background: rgba(0,0,0,0.5); padding: 10px; border-radius: 15px;" id="vidas">
+                ❤️❤️❤️
+            </div>
+            
+            <div id="mensajeVictoria" style="display: none; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 3rem; font-weight: 900; color: #ffd700; text-shadow: 0 0 30px #ff0066, 0 0 60px #ff0066; z-index: 100; text-align: center; animation: pulseTitle 1s infinite;">
+                ¡TE AMO CAMI!<br>
+                <span style="font-size: 1.5rem;">💘 Eres la mejor 💘</span>
+            </div>
+            
+            <div id="basket">🧺</div>
+        </div>
+        
+        <p style="color: #666; font-size: 1rem; margin-top: 15px; font-weight: bold;">
+            💡 Toca la canasta y arrastra sin soltar para moverla. ¡Cuidado con las bombas!
+        </p>
+    </div>
+
+    <!-- AUDIO SYSTEM SCRIPT -->
+    <script>
+        // Control de audio mejorado
+        let currentAudio = null;
+        
+        function toggleAudio(id, btnPlayId, btnPauseId) {
+            const audio = document.getElementById(id);
+            const btnPlay = document.getElementById(btnPlayId);
+            const btnPause = document.getElementById(btnPauseId);
+            
+            // Pausar otros audios
+            document.querySelectorAll('audio').forEach(a => {
+                if (a.id !== id && !a.paused) {
+                    a.pause();
+                    a.currentTime = 0;
+                }
+            });
+            
+            // Resetear otros botones
+            document.querySelectorAll('.play-btn').forEach(b => b.style.display = 'block');
+            document.querySelectorAll('.pause-btn-audio').forEach(b => b.style.display = 'none');
+            
+            if (audio.paused) {
+                audio.play();
+                btnPlay.style.display = 'none';
+                btnPause.style.display = 'block';
+                playSound('click');
+            } else {
+                audio.pause();
+                btnPlay.style.display = 'block';
+                btnPause.style.display = 'none';
+            }
+        }
+
+        function updateProgress(id) {
+            const audio = document.getElementById(id.replace('progress-', ''));
+            const progress = document.getElementById(id);
+            if (audio && progress) {
+                const percent = (audio.currentTime / audio.duration) * 100;
+                progress.style.width = percent + '%';
+            }
+        }
+
+        function seekAudio(e, id) {
+            const audio = document.getElementById(id);
+            const rect = e.currentTarget.getBoundingClientRect();
+            const pos = (e.clientX - rect.left) / rect.width;
+            audio.currentTime = pos * audio.duration;
+        }
+
+        function onAudioEnd(btnPlayId, btnPauseId) {
+            document.getElementById(btnPlayId).style.display = 'block';
+            document.getElementById(btnPauseId).style.display = 'none';
+        }
+
+        // GATO DETALLADO CON SONIDO
+        const canvasGato = document.getElementById('canvasGato');
+        const ctxGato = canvasGato.getContext('2d');
+        let gatoDibujado = false;
+
+        function dibujarGatoDetallado() {
+            ctxGato.clearRect(0, 0, canvasGato.width, canvasGato.height);
+            
+            // Sombra suave
+            ctxGato.fillStyle = 'rgba(0,0,0,0.1)';
+            ctxGato.beginPath();
+            ctxGato.ellipse(200, 360, 100, 20, 0, 0, Math.PI * 2);
+            ctxGato.fill();
+            
+            // Cuerpo principal (más detallado)
+            const gradientBody = ctxGato.createRadialGradient(200, 220, 20, 200, 220, 100);
+            gradientBody.addColorStop(0, '#ff69b4');
+            gradientBody.addColorStop(1, '#d14785');
+            ctxGato.fillStyle = gradientBody;
+            ctxGato.beginPath();
+            ctxGato.ellipse(200, 240, 90, 70, 0, 0, Math.PI * 2);
+            ctxGato.fill();
+            ctxGato.strokeStyle = '#b03060';
+            ctxGato.lineWidth = 4;
+            ctxGato.stroke();
+            
+            // Rayas del cuerpo
+            ctxGato.strokeStyle = '#b03060';
+            ctxGato.lineWidth = 3;
+            for(let i = 0; i < 4; i++) {
+                ctxGato.beginPath();
+                ctxGato.moveTo(160 + i * 25, 200);
+                ctxGato.lineTo(170 + i * 25, 280);
+                ctxGato.stroke();
+            }
+            
+            // Cabeza
+            const gradientHead = ctxGato.createRadialGradient(200, 130, 10, 200, 130, 65);
+            gradientHead.addColorStop(0, '#ff69b4');
+            gradientHead.addColorStop(1, '#d14785');
+            ctxGato.fillStyle = gradientHead;
+            ctxGato.beginPath();
+            ctxGato.arc(200, 130, 65, 0, Math.PI * 2);
+            ctxGato.fill();
+            ctxGato.strokeStyle = '#b03060';
+            ctxGato.lineWidth = 4;
+            ctxGato.stroke();
+            
+            // Orejas (triángulos sofisticados)
+            ctxGato.fillStyle = '#ff1493';
+            // Oreja izquierda
+            ctxGato.beginPath();
+            ctxGato.moveTo(145, 95);
+            ctxGato.lineTo(125, 45);
+            ctxGato.lineTo(165, 75);
+            ctxGato.closePath();
+            ctxGato.fill();
+            ctxGato.strokeStyle = '#b03060';
+            ctxGato.lineWidth = 3;
+            ctxGato.stroke();
+            // Interior oreja izq
+            ctxGato.fillStyle = '#ffb6c1';
+            ctxGato.beginPath();
+            ctxGato.moveTo(145, 85);
+            ctxGato.lineTo(135, 55);
+            ctxGato.lineTo(155, 75);
+            ctxGato.fill();
+            
+            // Oreja derecha
+            ctxGato.fillStyle = '#ff1493';
+            ctxGato.beginPath();
+            ctxGato.moveTo(255, 95);
+            ctxGato.lineTo(275, 45);
+            ctxGato.lineTo(235, 75);
+            ctxGato.closePath();
+            ctxGato.fill();
+            ctxGato.stroke();
+            // Interior oreja der
+            ctxGato.fillStyle = '#ffb6c1';
+            ctxGato.beginPath();
+            ctxGato.moveTo(255, 85);
+            ctxGato.lineTo(265, 55);
+            ctxGato.lineTo(245, 75);
+            ctxGato.fill();
+            
+            // Ojos (grandes y expresivos)
+            // Blanco
+            ctxGato.fillStyle = '#fff';
+            ctxGato.beginPath();
+            ctxGato.ellipse(175, 120, 22, 28, 0, 0, Math.PI * 2);
+            ctxGato.fill();
+            ctxGato.beginPath();
+            ctxGato.ellipse(225, 120, 22, 28, 0, 0, Math.PI * 2);
+            ctxGato.fill();
+            
+            // Iris verde brillante
+            const gradientEye = ctxGato.createRadialGradient(175, 120, 5, 175, 120, 18);
+            gradientEye.addColorStop(0, '#00ff00');
+            gradientEye.addColorStop(1, '#008000');
+            ctxGato.fillStyle = gradientEye;
+            ctxGato.beginPath();
+            ctxGato.arc(175, 120, 18, 0, Math.PI * 2);
+            ctxGato.fill();
+            
+            const gradientEye2 = ctxGato.createRadialGradient(225, 120, 5, 225, 120, 18);
+            gradientEye2.addColorStop(0, '#00ff00');
+            gradientEye2.addColorStop(1, '#008000');
+            ctxGato.fillStyle = gradientEye2;
+            ctxGato.beginPath();
+            ctxGato.arc(225, 120, 18, 0, Math.PI * 2);
+            ctxGato.fill();
+            
+            // Pupilas
+            ctxGato.fillStyle = '#000';
+            ctxGato.beginPath();
+            ctxGato.ellipse(175, 120, 8, 14, 0, 0, Math.PI * 2);
+            ctxGato.fill();
+            ctxGato.beginPath();
+            ctxGato.ellipse(225, 120, 8, 14, 0, 0, Math.PI * 2);
+            ctxGato.fill();
+            
+            // Brillo en ojos
+            ctxGato.fillStyle = '#fff';
+            ctxGato.beginPath();
+            ctxGato.arc(178, 115, 5, 0, Math.PI * 2);
+            ctxGato.fill();
+            ctxGato.beginPath();
+            ctxGato.arc(228, 115, 5, 0, Math.PI * 2);
+            ctxGato.fill();
+            
+            // Nariz (triángulo rosa)
+            ctxGato.fillStyle = '#ff0066';
+            ctxGato.beginPath();
+            ctxGato.moveTo(200, 145);
+            ctxGato.lineTo(190, 160);
+            ctxGato.lineTo(210, 160);
+            ctxGato.closePath();
+            ctxGato.fill();
+            
+            // Boca (sonrisa)
+            ctxGato.strokeStyle = '#000';
+            ctxGato.lineWidth = 3;
+            ctxGato.beginPath();
+            ctxGato.moveTo(200, 160);
+            ctxGato.lineTo(200, 170);
+            ctxGato.stroke();
+            ctxGato.beginPath();
+            ctxGato.arc(185, 170, 15, 0, Math.PI, false);
+            ctxGato.stroke();
+            ctxGato.beginPath();
+            ctxGato.arc(215, 170, 15, 0, Math.PI, false);
+            ctxGato.stroke();
+            
+            // Bigotes
+            ctxGato.strokeStyle = '#333';
+            ctxGato.lineWidth = 2;
+            // Izq
+            ctxGato.beginPath(); ctxGato.moveTo(140, 155); ctxGato.lineTo(90, 145); ctxGato.stroke();
+            ctxGato.beginPath(); ctxGato.moveTo(140, 165); ctxGato.lineTo(85, 165); ctxGato.stroke();
+            ctxGato.beginPath(); ctxGato.moveTo(140, 175); ctxGato.lineTo(90, 185); ctxGato.stroke();
+            // Der
+            ctxGato.beginPath(); ctxGato.moveTo(260, 155); ctxGato.lineTo(310, 145); ctxGato.stroke();
+            ctxGato.beginPath(); ctxGato.moveTo(260, 165); ctxGato.lineTo(315, 165); ctxGato.stroke();
+            ctxGato.beginPath(); ctxGato.moveTo(260, 175); ctxGato.lineTo(310, 185); ctxGato.stroke();
+            
+            // Cola (curva elegante)
+            ctxGato.strokeStyle = '#ff69b4';
+            ctxGato.lineWidth = 18;
+            ctxGato.lineCap = 'round';
+            ctxGato.beginPath();
+            ctxGato.moveTo(280, 260);
+            ctxGato.bezierCurveTo(340, 240, 360, 180, 340, 130);
+            ctxGato.stroke();
+            // Rayas cola
+            ctxGato.strokeStyle = '#b03060';
+            ctxGato.lineWidth = 4;
+            for(let i = 0; i < 4; i++) {
+                ctxGato.beginPath();
+                ctxGato.moveTo(300 + i * 15, 250 - i * 20);
+                ctxGato.lineTo(310 + i * 15, 240 - i * 20);
+                ctxGato.stroke();
+            }
+            
+            // Patas
+            ctxGato.fillStyle = '#ff69b4';
+            // Delantera izq
+            ctxGato.beginPath();
+            ctxGato.roundRect(140, 290, 35, 50, 15);
+            ctxGato.fill();
+            ctxGato.strokeStyle = '#b03060';
+            ctxGato.lineWidth = 3;
+            ctxGato.stroke();
+            // Delantera der
+            ctxGato.beginPath();
+            ctxGato.roundRect(225, 290, 35, 50, 15);
+            ctxGato.fill();
+            ctxGato.stroke();
+            
+            // Garras
+            ctxGato.fillStyle = '#fff';
+            for(let i = 0; i < 3; i++) {
+                ctxGato.beginPath();
+                ctxGato.ellipse(148 + i * 10, 335, 3, 8, 0, 0, Math.PI * 2);
+                ctxGato.fill();
+                ctxGato.beginPath();
+                ctxGato.ellipse(233 + i * 10, 335, 3, 8, 0, 0, Math.PI * 2);
+                ctxGato.fill();
+            }
+            
+            gatoDibujado = true;
+        }
+
+        function dibujarHeladoDetallado() {
+            if (!gatoDibujado) dibujarGatoDetallado();
+            
+            // Mano del gato sosteniendo helado (posición derecha)
+            // Cono
+            const gradientCono = ctxGato.createLinearGradient(290, 180, 310, 280);
+            gradientCono.addColorStop(0, '#d2691e');
+            gradientCono.addColorStop(1, '#8b4513');
+            ctxGato.fillStyle = gradientCono;
+            ctxGato.beginPath();
+            ctxGato.moveTo(290, 200);
+            ctxGato.lineTo(310, 280);
+            ctxGato.lineTo(330, 200);
+            ctxGato.closePath();
+            ctxGato.fill();
+            ctxGato.strokeStyle = '#5d4037';
+            ctxGato.lineWidth = 3;
+            ctxGato.stroke();
+            
+            // Textura cono (rejilla)
+            ctxGato.strokeStyle = '#5d4037';
+            ctxGato.lineWidth = 1;
+            for(let i = 0; i < 4; i++) {
+                ctxGato.beginPath();
+                ctxGato.moveTo(295 + i * 5, 200 + i * 15);
+                ctxGato.lineTo(325 - i * 5, 200 + i * 15);
+                ctxGato.stroke();
+            }
+            
+            // Bola de helado (rosa fresa)
+            const gradientHelado = ctxGato.createRadialGradient(310, 185, 5, 310, 185, 30);
+            gradientHelado.addColorStop(0, '#ffb6c1');
+            gradientHelado.addColorStop(1, '#ff69b4');
+            ctxGato.fillStyle = gradientHelado;
+            ctxGato.beginPath();
+            ctxGato.arc(310, 185, 30, 0, Math.PI * 2);
+            ctxGato.fill();
+            ctxGato.strokeStyle = '#d14785';
+            ctxGato.lineWidth = 3;
+            ctxGato.stroke();
+            
+            // Textura helado (ondulado)
+            ctxGato.strokeStyle = 'rgba(255,255,255,0.6)';
+            ctxGato.lineWidth = 3;
+            ctxGato.beginPath();
+            ctxGato.moveTo(285, 180);
+            ctxGato.quadraticCurveTo(295, 170, 305, 180);
+            ctxGato.quadraticCurveTo(315, 190, 325, 180);
+            ctxGato.quadraticCurveTo(335, 170, 340, 185);
+            ctxGato.stroke();
+            
+            // Cobertura de chocolate
+            ctxGato.fillStyle = '#5d4037';
+            ctxGato.beginPath();
+            ctxGato.arc(310, 175, 25, Math.PI, 0);
+            ctxGato.fill();
+            // Goteo
+            ctxGato.beginPath();
+            ctxGato.moveTo(290, 175);
+            ctxGato.lineTo(290, 190);
+            ctxGato.lineTo(300, 185);
+            ctxGato.fill();
+            
+            // Cereza
+            const gradientCereza = ctxGato.createRadialGradient(310, 150, 2, 310, 150, 12);
+            gradientCereza.addColorStop(0, '#ff0000');
+            gradientCereza.addColorStop(1, '#8b0000');
+            ctxGato.fillStyle = gradientCereza;
+            ctxGato.beginPath();
+            ctxGato.arc(310, 155, 12, 0, Math.PI * 2);
+            ctxGato.fill();
+            // Brillo cereza
+            ctxGato.fillStyle = 'rgba(255,255,255,0.6)';
+            ctxGato.beginPath();
+            ctxGato.arc(306, 151, 4, 0, Math.PI * 2);
+            ctxGato.fill();
+            // Tallo
+            ctxGato.strokeStyle = '#228b22';
+            ctxGato.lineWidth = 3;
+            ctxGato.beginPath();
+            ctxGato.moveTo(310, 143);
+            ctxGato.quadraticCurveTo(315, 130, 320, 125);
+            ctxGato.stroke();
+            
+            // Hoja
+            ctxGato.fillStyle = '#32cd32';
+            ctxGato.beginPath();
+            ctxGato.ellipse(322, 128, 8, 4, Math.PI / 4, 0, Math.PI * 2);
+            ctxGato.fill();
+            
+            document.getElementById('gatoMensaje').style.display = 'block';
+        }
+
+        function animarGato() {
+            if (!gatoDibujado) return;
+            // Efecto de brillo en los ojos
+            ctxGato.fillStyle = '#ffff00';
+            ctxGato.beginPath();
+            ctxGato.arc(178, 115, 8, 0, Math.PI * 2);
+            ctxGato.fill();
+            ctxGato.beginPath();
+            ctxGato.arc(228, 115, 8, 0, Math.PI * 2);
+            ctxGato.fill();
+            
+            setTimeout(() => {
+                ctxGato.fillStyle = '#fff';
+                ctxGato.beginPath();
+                ctxGato.arc(178, 115, 5, 0, Math.PI * 2);
+                ctxGato.fill();
+                ctxGato.beginPath();
+                ctxGato.arc(228, 115, 5, 0, Math.PI * 2);
+                ctxGato.fill();
+            }, 300);
+        }
+
+        function limpiarGato() {
+            ctxGato.clearRect(0, 0, canvasGato.width, canvasGato.height);
+            gatoDibujado = false;
+            document.getElementById('gatoMensaje').style.display = 'none';
+        }
+
+        function guardarGato() {
+            const link = document.createElement('a');
+            link.download = 'nuestro-gato-magico.png';
+            link.href = canvasGato.toDataURL();
+            link.click();
+            alert('¡Gato guardado! 🐱✨');
+        }
+
+        // CORAZÓN CON LUCES LED
+        function formarCorazonLED() {
+            const area = document.getElementById('corazon-nombres-area');
+            area.innerHTML = '';
+            
+            const nombre1 = "CAMILA";
+            const nombre2 = "JUAN PABLO";
+            
+            // Crear luces LED de fondo
+            for (let i = 0; i < 30; i++) {
+                const led = document.createElement('div');
+                led.className = 'led-corazon';
+                led.style.left = Math.random() * 90 + 5 + '%';
+                led.style.top = Math.random() * 90 + 5 + '%';
+                led.style.animationDelay = Math.random() * 2 + 's';
+                led.style.background = ['#ff0066', '#ffd700', '#00ffff', '#ff69b4'][Math.floor(Math.random() * 4)];
+                area.appendChild(led);
+            }
+            
+            // Posiciones calculadas para corazón perfecto
+            const heartPath = [
+                {x: 50, y: 20}, {x: 35, y: 10}, {x: 20, y: 15}, {x: 15, y: 30},
+                {x: 20, y: 45}, {x: 35, y: 60}, {x: 50, y: 75}, {x: 65, y: 60},
+                {x: 80, y: 45}, {x: 85, y: 30}, {x: 80, y: 15}, {x: 65, y: 10}
+            ];
+            
+            let delay = 0;
+            
+            // Colocar CAMILA en lado izquierdo
+            const leftPositions = [{x: 25, y: 30}, {x: 20, y: 40}, {x: 18, y: 50}, 
+                                  {x: 22, y: 60}, {x: 28, y: 70}, {x: 35, y: 80}];
+            
+            nombre1.split('').forEach((letra, i) => {
+                setTimeout(() => {
+                    const span = document.createElement('span');
+                    span.className = 'letra-corazon visible';
+                    span.innerText = letra;
+                    span.style.left = leftPositions[i].x + '%';
+                    span.style.top = leftPositions[i].y + '%';
+                    span.style.transform = 'translate(-50%, -50%)';
+                    area.appendChild(span);
+                    playSound('click');
+                }, delay);
+                delay += 200;
+            });
+            
+            // Corazón central LED
+            setTimeout(() => {
+                const heart = document.createElement('span');
+                heart.className = 'letra-corazon visible';
+                heart.innerText = '❤️';
+                heart.style.left = '50%';
+                heart.style.top = '45%';
+                heart.style.fontSize = '4rem';
+                heart.style.background = 'linear-gradient(135deg, #ffd700, #ff0066)';
+                heart.style.transform = 'translate(-50%, -50%)';
+                heart.style.animation = 'pulseTitle 1s infinite';
+                area.appendChild(heart);
+                playSound('love');
+            }, delay);
+            delay += 300;
+            
+            // Colocar JUAN PABLO en lado derecho
+            const rightPositions = [{x: 75, y: 30}, {x: 80, y: 40}, {x: 82, y: 50},
+                                   {x: 78, y: 60}, {x: 72, y: 70}, {x: 65, y: 80},
+                                   {x: 58, y: 85}, {x: 68, y: 90}, {x: 78, y: 88}];
+            
+            nombre2.split('').forEach((letra, i) => {
+                if (rightPositions[i]) {
+                    setTimeout(() => {
+                        const span = document.createElement('span');
+                        span.className = 'letra-corazon visible';
+                        span.innerText = letra;
+                        span.style.left = rightPositions[i].x + '%';
+                        span.style.top = rightPositions[i].y + '%';
+                        span.style.transform = 'translate(-50%, -50%)';
+                        area.appendChild(span);
+                        playSound('click');
+                    }, delay);
+                    delay += 200;
+                }
+            });
+        }
+
+        // REINA PEPIADA
+        const letraReina = [
+            {t: 0, txt: "🎵 Reina Pepiada - Álvaro Díaz 🎵"},
+            {t: 3, txt: "Tú, mi reina pepiada"},
+            {t: 6, txt: "Sé que esta semana ha sido complicada"},
+            {t: 9, txt: "No hay rockstars en cuentos de hada'"},
+            {t: 16, txt: "Girasoles to'as las madrugadas"},
+            {t: 28, txt: "'Toy ahorrando pa' comprarte el sol"},
+            {t: 40, txt: "Tú me endulzas con tu pelo..."},
+            {t: 60, txt: "Ah, a mí, me haces sentir..."},
+            {t: 85, txt: "❤️ Tú, mi reina pepiada... ❤️"}
+        ];
+
+        function iniciarReina() {
+            const audio = document.getElementById('audioReina');
+            audio.play();
+            document.getElementById('btnPlayReina').style.display = 'none';
+            document.getElementById('btnPauseReina').style.display = 'inline-block';
+        }
+
+        function pausarReina() {
+            const audio = document.getElementById('audioReina');
+            audio.pause();
+            document.getElementById('btnPlayReina').style.display = 'inline-block';
+            document.getElementById('btnPauseReina').style.display = 'none';
+        }
+
+        function updateLyrics() {
+            const audio = document.getElementById('audioReina');
+            const display = document.getElementById('lyricsDisplay');
+            const current = letraReina.slice().reverse().find(l => audio.currentTime >= l.t);
+            if (current) display.innerText = current.txt;
+        }
+
+        function terminarReina() {
+            document.getElementById('btnPlayReina').style.display = 'inline-block';
+            document.getElementById('btnPauseReina').style.display = 'none';
+        }
+
+        // CANVAS FLORES
+        const canvasFlor = document.getElementById('canvasFlor');
+        const ctxFlor = canvasFlor.getContext('2d');
+        let florColor = '#ff0066';
+        let florSize = 8;
+
+        function setFlorColor(color, btn) {
+            florColor = color;
+            document.querySelectorAll('#canvasFlor + .tools-container .color-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            playSound('click');
+        }
+
+        function setFlorSize(size) { 
+            florSize = size; 
+            document.getElementById('florSizeVal').innerText = size;
+        }
+
+        function generarRosa() {
+            const cx = canvasFlor.width / 2;
+            const cy = canvasFlor.height / 2 - 30;
+            
+            // Pétalos en espiral
+            for (let i = 0; i < 12; i++) {
+                const angle = (i / 12) * Math.PI * 2;
+                const x = cx + Math.cos(angle) * 50;
+                const y = cy + Math.sin(angle) * 50;
+                
+                const gradient = ctxFlor.createRadialGradient(x, y, 5, x, y, 40);
+                gradient.addColorStop(0, florColor);
+                gradient.addColorStop(1, '#cc0052');
+                
+                ctxFlor.fillStyle = gradient;
+                ctxFlor.beginPath();
+                ctxFlor.ellipse(x, y, 40, 25, angle + Math.PI/4, 0, Math.PI * 2);
+                ctxFlor.fill();
+            }
+            
+            // Centro
+            ctxFlor.fillStyle = '#ffd700';
+            ctxFlor.beginPath();
+            ctxFlor.arc(cx, cy, 25, 0, Math.PI * 2);
+            ctxFlor.fill();
+            
+            // Tallo
+            ctxFlor.strokeStyle = '#228b22';
+            ctxFlor.lineWidth = 10;
+            ctxFlor.beginPath();
+            ctxFlor.moveTo(cx, cy + 30);
+            ctxFlor.lineTo(cx, 350);
+            ctxFlor.stroke();
+            
+            // Hojas
+            ctxFlor.fillStyle = '#32cd32';
+            ctxFlor.beginPath();
+            ctxFlor.ellipse(cx - 30, 280, 30, 12, -0.5, 0, Math.PI * 2);
+            ctxFlor.fill();
+            ctxFlor.beginPath();
+            ctxFlor.ellipse(cx + 30, 310, 30, 12, 0.5, 0, Math.PI * 2);
+            ctxFlor.fill();
+            
+            playSound('magic');
+        }
+
+        function generarGirasol() {
+            const cx = canvasFlor.width / 2;
+            const cy = canvasFlor.height / 2 - 30;
+            
+            // Pétalos amarillos
+            ctxFlor.fillStyle = '#ffd700';
+            for (let i = 0; i < 16; i++) {
+                const angle = (i / 16) * Math.PI * 2;
+                const x = cx + Math.cos(angle) * 70;
+                const y = cy + Math.sin(angle) * 70;
+                ctxFlor.beginPath();
+                ctxFlor.ellipse(x, y, 50, 15, angle, 0, Math.PI * 2);
+                ctxFlor.fill();
+            }
+            
+            // Centro café
+            const gradient = ctxFlor.createRadialGradient(cx, cy, 5, cx, cy, 40);
+            gradient.addColorStop(0, '#8b4513');
+            gradient.addColorStop(1, '#5d4037');
+            ctxFlor.fillStyle = gradient;
+            ctxFlor.beginPath();
+            ctxFlor.arc(cx, cy, 40, 0, Math.PI * 2);
+            ctxFlor.fill();
+            
+            // Tallo grueso
+            ctxFlor.fillStyle = '#228b22';
+            ctxFlor.fillRect(cx - 8, cy + 40, 16, 120);
+            
+            playSound('magic');
+        }
+
+        function generarTallo() {
+            const cx = canvasFlor.width / 2;
+            ctxFlor.strokeStyle = '#228b22';
+            ctxFlor.lineWidth = 8;
+            ctxFlor.beginPath();
+            ctxFlor.moveTo(cx, 150);
+            ctxFlor.quadraticCurveTo(cx + 20, 250, cx, 380);
+            ctxFlor.stroke();
+        }
+
+        function limpiarFlor() {
+            ctxFlor.clearRect(0, 0, canvasFlor.width, canvasFlor.height);
+        }
+
+        function guardarFlor() {
+            const link = document.createElement('a');
+            link.download = 'mi-flor-para-cami.png';
+            link.href = canvasFlor.toDataURL();
+            link.click();
+            alert('¡Flor guardada! 💐 Te la mandaré pronto');
+        }
+
+        // Dibujo libre flores
+        let dibujandoFlor = false;
+        canvasFlor.addEventListener('mousedown', (e) => {
+            dibujandoFlor = true;
+            const rect = canvasFlor.getBoundingClientRect();
+            ctxFlor.beginPath();
+            ctxFlor.moveTo(e.clientX - rect.left, e.clientY - rect.top);
+        });
+
+        canvasFlor.addEventListener('mousemove', (e) => {
+            if (!dibujandoFlor) return;
+            const rect = canvasFlor.getBoundingClientRect();
+            ctxFlor.lineTo(e.clientX - rect.left, e.clientY - rect.top);
+            ctxFlor.strokeStyle = florColor;
+            ctxFlor.lineWidth = florSize;
+            ctxFlor.lineCap = 'round';
+            ctxFlor.stroke();
+        });
+
+        canvasFlor.addEventListener('mouseup', () => dibujandoFlor = false);
+        canvasFlor.addEventListener('mouseleave', () => dibujandoFlor = false);
+
+        // Touch
+        canvasFlor.addEventListener('touchstart', (e) => {
+            e.preventDefault();
+            dibujandoFlor = true;
+            const touch = e.touches[0];
+            const rect = canvasFlor.getBoundingClientRect();
+            ctxFlor.beginPath();
+            ctxFlor.moveTo(touch.clientX - rect.left, touch.clientY - rect.top);
+        });
+
+        canvasFlor.addEventListener('touchmove', (e) => {
+            e.preventDefault();
+            if (!dibujandoFlor) return;
+            const touch = e.touches[0];
+            const rect = canvasFlor.getBoundingClientRect();
+            ctxFlor.lineTo(touch.clientX - rect.left, touch.clientY - rect.top);
+            ctxFlor.strokeStyle = florColor;
+            ctxFlor.lineWidth = florSize;
+            ctxFlor.stroke();
+        });
+
+        canvasFlor.addEventListener('touchend', () => dibujandoFlor = false);
+
+        // CANVAS DIBUJO LIBRE (CORAZONES)
+        const canvasDraw = document.getElementById('canvasDraw');
+        const ctxDraw = canvasDraw.getContext('2d');
+        let drawColor = '#ff0066';
+        let drawSize = 5;
+
+        function setDrawColor(color, btn) {
+            drawColor = color;
+            document.querySelectorAll('#canvasDraw + .tools-container .color-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            playSound('click');
+        }
+
+        function setDrawSize(size) { 
+            drawSize = size; 
+            document.getElementById('drawSizeVal').innerText = size;
+        }
+
+        function templateDosCorazones() {
+            const cx = canvasDraw.width / 2;
+            const cy = canvasDraw.height / 2;
+            
+            // Corazón izquierdo
+            ctxDraw.strokeStyle = 'rgba(255,0,102,0.3)';
+            ctxDraw.lineWidth = 2;
+            ctxDraw.setLineDash([5, 5]);
+            dibujarCorazonEnCanvas(cx - 80, cy, 50);
+            
+            // Corazón derecho
+            dibujarCorazonEnCanvas(cx + 80, cy, 50);
+            
+            // Conector
+            ctxDraw.beginPath();
+            ctxDraw.moveTo(cx - 30, cy);
+            ctxDraw.lineTo(cx + 30, cy);
+            ctxDraw.stroke();
+            ctxDraw.setLineDash([]);
+        }
+
+        function dibujarCorazonEnCanvas(cx, cy, size) {
+            ctxDraw.beginPath();
+            for (let t = 0; t < 2 * Math.PI; t += 0.1) {
+                const x = 16 * Math.pow(Math.sin(t), 3);
+                const y = -(13 * Math.cos(t) - 5 * Math.cos(2*t) - 2 * Math.cos(3*t) - Math.cos(4*t));
+                const px = cx + x * size / 16;
+                const py = cy + y * size / 13;
+                if (t === 0) ctxDraw.moveTo(px, py);
+                else ctxDraw.lineTo(px, py);
+            }
+            ctxDraw.closePath();
+            ctxDraw.stroke();
+        }
+
+        function templateCorazonFlechado() {
+            const cx = canvasDraw.width / 2;
+            const cy = canvasDraw.height / 2;
+            dibujarCorazonEnCanvas(cx, cy + 20, 70);
+            
+            // Flecha
+            ctxDraw.strokeStyle = 'rgba(255,0,102,0.3)';
+            ctxDraw.setLineDash([5, 5]);
+            ctxDraw.beginPath();
+            ctxDraw.moveTo(cx - 100, cy - 50);
+            ctxDraw.lineTo(cx + 100, cy + 90);
+            ctxDraw.stroke();
+            ctxDraw.setLineDash([]);
+        }
+
+        function templateInfinito() {
+            const cx = canvasDraw.width / 2;
+            const cy = canvasDraw.height / 2;
+            ctxDraw.strokeStyle = 'rgba(255,0,102,0.3)';
+            ctxDraw.setLineDash([5, 5]);
+            ctxDraw.lineWidth = 3;
+            ctxDraw.beginPath();
+            ctxDraw.moveTo(cx - 100, cy);
+            ctxDraw.bezierCurveTo(cx - 50, cy - 80, cx + 50, cy + 80, cx + 100, cy);
+            ctxDraw.bezierCurveTo(cx + 50, cy - 80, cx - 50, cy + 80, cx - 100, cy);
+            ctxDraw.stroke();
+            ctxDraw.setLineDash([]);
+        }
+
+        function clearDraw() {
+            ctxDraw.clearRect(0, 0, canvasDraw.width, canvasDraw.height);
+        }
+
+        function guardarDibujo() {
+            const link = document.createElement('a');
+            link.download = 'nuestros-corazones-unidos.png';
+            link.href = canvasDraw.toDataURL();
+            link.click();
+            alert('¡Dibujo guardado! 💕 Lo conservaré para siempre');
+        }
+
+        // Dibujo libre
+        let dibujando = false;
+        canvasDraw.addEventListener('mousedown', (e) => {
+            dibujando = true;
+            const rect = canvasDraw.getBoundingClientRect();
+            ctxDraw.beginPath();
+            ctxDraw.moveTo(e.clientX - rect.left, e.clientY - rect.top);
+        });
+
+        canvasDraw.addEventListener('mousemove', (e) => {
+            if (!dibujando) return;
+            const rect = canvasDraw.getBoundingClientRect();
+            ctxDraw.lineTo(e.clientX - rect.left, e.clientY - rect.top);
+            ctxDraw.strokeStyle = drawColor;
+            ctxDraw.lineWidth = drawSize;
+            ctxDraw.lineCap = 'round';
+            ctxDraw.stroke();
+        });
+
+        canvasDraw.addEventListener('mouseup', () => dibujando = false);
+        canvasDraw.addEventListener('mouseleave', () => dibujando = false);
+
+        canvasDraw.addEventListener('touchstart', (e) => {
+            e.preventDefault();
+            dibujando = true;
+            const touch = e.touches[0];
+            const rect = canvasDraw.getBoundingClientRect();
+            ctxDraw.beginPath();
+            ctxDraw.moveTo(touch.clientX - rect.left, touch.clientY - rect.top);
+        });
+
+        canvasDraw.addEventListener('touchmove', (e) => {
+            e.preventDefault();
+            if (!dibujando) return;
+            const touch = e.touches[0];
+            const rect = canvasDraw.getBoundingClientRect();
+            ctxDraw.lineTo(touch.clientX - rect.left, touch.clientY - rect.top);
+            ctxDraw.strokeStyle = drawColor;
+            ctxDraw.lineWidth = drawSize;
+            ctxDraw.stroke();
+        });
+
+        canvasDraw.addEventListener('touchend', () => dibujando = false);
+
+        // ZONA DE FOTOS
+        let fotosSubidas = [];
+        const dropZone = document.getElementById('dropZone');
+
+        dropZone.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            dropZone.classList.add('dragover');
+        });
+
+        dropZone.addEventListener('dragleave', () => {
+            dropZone.classList.remove('dragover');
+        });
+
+        dropZone.addEventListener('drop', (e) => {
+            e.preventDefault();
+            dropZone.classList.remove('dragover');
+            procesarArchivos(e.dataTransfer.files);
+        });
+
+        function handleFiles(e) {
+            procesarArchivos(e.target.files);
+        }
+
+        function procesarArchivos(files) {
+            const preview = document.getElementById('previewContainer');
+            
+            Array.from(files).forEach(file => {
+                if (file.type.startsWith('image/') || file.type.startsWith('video/')) {
+                    fotosSubidas.push(file);
+                    const reader = new FileReader();
+                    
+                    reader.onload = (e) => {
+                        const div = document.createElement('div');
+                        div.style.cssText = 'position: relative; width: 100px; height: 100px; border-radius: 15px; overflow: hidden; border: 4px solid #ff0066; box-shadow: 0 5px 15px rgba(0,0,0,0.2);';
+                        
+                        if (file.type.startsWith('image/')) {
+                            div.innerHTML = `
+                                <img src="${e.target.result}" style="width: 100%; height: 100%; object-fit: cover;" onclick="openLightbox('${e.target.result}', 'Nuestro momento especial'); playSound('click')">
+                                <button onclick="this.parentElement.remove(); event.stopPropagation();" style="position: absolute; top: 5px; right: 5px; background: rgba(255,0,0,0.9); color: white; border: none; border-radius: 50%; width: 30px; height: 30px; cursor: pointer; font-weight: bold;">×</button>
+                            `;
+                        } else {
+                            div.innerHTML = `
+                                <video src="${e.target.result}" style="width: 100%; height: 100%; object-fit: cover;" onclick="this.play()"></video>
+                                <button onclick="this.parentElement.remove(); event.stopPropagation();" style="position: absolute; top: 5px; right: 5px; background: rgba(255,0,0,0.9); color: white; border: none; border-radius: 50%; width: 30px; height: 30px; cursor: pointer; font-weight: bold;">×</button>
+                            `;
+                        }
+                        
+                        preview.appendChild(div);
+                        playSound('magic');
+                        crearBrillitos(window.innerWidth/2, window.innerHeight/2);
+                    };
+                    reader.readAsDataURL(file);
+                }
+            });
+            
+            document.getElementById('btnEnviar').style.display = 'inline-block';
+        }
+
+        function enviarCorreo() {
+            const subject = encodeURIComponent('Nuestros Momentos Especiales 💕');
+            const body = encodeURIComponent(`Hola mi amor,
+
+Te envío estas fotos de nuestros momentos especiales juntos. Cada imagen es un recuerdo invaluable para mí.
+
+Con todo mi amor eterno,
+Juan Pablo 💕🕷️`);
+            
+            window.location.href = `mailto:mrproespinosa69@gmail.com?subject=${subject}&body=${body}`;
+            alert('Se abrirá tu correo. Adjunta las fotos y envíamelas. ¡Te amo! ❤️');
+            playSound('love');
+        }
+
+        // JUEGO
+        let gameActive = false;
+        let gamePaused = false;
+        let score = 0;
+        let vidas = 3;
+        let bombHits = 0;
+        let basketPos = 50;
+        let gameInterval, bombInterval;
+        let isDraggingBasket = false;
+
+        const gameArea = document.getElementById('game-area');
+        const basket = document.getElementById('basket');
+
+        function iniciarJuego() {
+            gameActive = true;
+            gamePaused = false;
+            score = 0;
+            vidas = 3;
+            bombHits = 0;
+            document.getElementById('score').innerText = score;
+            document.getElementById('bombHits').innerText = bombHits;
+            document.getElementById('vidas').innerText = '❤️❤️❤️';
+            
+            document.getElementById('btnIniciar').style.display = 'none';
+            document.getElementById('btnPausar').style.display = 'inline-block';
+            document.getElementById('mensajeVictoria').style.display = 'none';
+            
+            gameInterval = setInterval(createCat, 1500);
+            bombInterval = setInterval(createBomb, 2500);
+            playSound('magic');
+        }
+
+        function pausarJuego() {
+            gamePaused = !gamePaused;
+            document.getElementById('btnPausar').innerText = gamePaused ? '▶ REANUDAR' : '⏸ PAUSAR';
+            playSound('click');
+        }
+
+        function reiniciarJuego() {
+            gameActive = false;
+            gamePaused = false;
+            clearInterval(gameInterval);
+            clearInterval(bombInterval);
+            document.querySelectorAll('.cat-item, .bomb-item').forEach(el => el.remove());
+            document.getElementById('btnIniciar').style.display = 'inline-block';
+            document.getElementById('btnPausar').style.display = 'none';
+            playSound('click');
+        }
+
+        function updateBasketPosition(clientX) {
+            const rect = gameArea.getBoundingClientRect();
+            const relativeX = clientX - rect.left;
+            basketPos = (relativeX / rect.width) * 100;
+            if (basketPos < 10) basketPos = 10;
+            if (basketPos > 90) basketPos = 90;
+            basket.style.left = basketPos + '%';
+        }
+
+        // Sistema de arrastre mejorado
+        basket.addEventListener('mousedown', (e) => {
+            isDraggingBasket = true;
+            e.preventDefault();
+            basket.style.cursor = 'grabbing';
+        });
+
+        document.addEventListener('mousemove', (e) => {
+            if (!isDraggingBasket || !gameActive || gamePaused) return;
+            updateBasketPosition(e.clientX);
+        });
+
+        document.addEventListener('mouseup', () => {
+            isDraggingBasket = false;
+            basket.style.cursor = 'grab';
+        });
+
+        // Touch events optimizados
+        basket.addEventListener('touchstart', (e) => {
+            isDraggingBasket = true;
+            e.preventDefault();
+            basket.style.transform = 'translateX(-50%) scale(1.1)';
+        }, {passive: false});
+
+        document.addEventListener('touchmove', (e) => {
+            if (!isDraggingBasket || !gameActive || gamePaused) return;
+            updateBasketPosition(e.touches[0].clientX);
+        }, {passive: false});
+
+        document.addEventListener('touchend', () => {
+            if (isDraggingBasket) {
+                isDraggingBasket = false;
+                basket.style.transform = 'translateX(-50%) scale(1)';
+            }
+        });
+
+        // También permitir tocar en el área del juego cerca de la canasta
+        gameArea.addEventListener('touchmove', (e) => {
+            if (!gameActive || gamePaused || isDraggingBasket) return;
+            const touch = e.touches[0];
+            const rect = gameArea.getBoundingClientRect();
+            const relativeY = touch.clientY - rect.top;
+            if (relativeY > rect.height - 150) {
+                updateBasketPosition(touch.clientX);
+            }
+        }, {passive: false});
+
+        function createCat() {
+            if (!gameActive || gamePaused) return;
+            
+            const cat = document.createElement('div');
+            cat.className = 'cat-item';
+            cat.innerText = ['🐱', '🐈', '😺', '🐱'][Math.floor(Math.random() * 4)];
+            cat.style.left = Math.random() * 80 + 10 + '%';
+            cat.style.top = '-60px';
+            cat.style.position = 'absolute';
+            cat.style.fontSize = '50px';
+            cat.style.zIndex = '10';
+            cat.style.filter = 'drop-shadow(0 5px 5px rgba(0,0,0,0.3))';
+            gameArea.appendChild(cat);
+            
+            let pos = -60;
+            const speed = 3 + Math.random();
+            
+            const fall = setInterval(() => {
+                if (!gameActive) { clearInterval(fall); cat.remove(); return; }
+                if (gamePaused) return;
+                
+                pos += speed;
+                cat.style.top = pos + 'px';
+                
+                const catRect = cat.getBoundingClientRect();
+                const basketRect = basket.getBoundingClientRect();
+                
+                if (catRect.bottom >= basketRect.top && catRect.top <= basketRect.bottom &&
+                    catRect.right >= basketRect.left && catRect.left <= basketRect.right) {
+                    score++;
+                    document.getElementById('score').innerText = score;
+                    cat.remove();
+                    clearInterval(fall);
+                    playSound('click');
+                    
+                    // Efecto visual canasta
+                    basket.style.transform = 'translateX(-50%) scale(1.2)';
+                    setTimeout(() => basket.style.transform = 'translateX(-50%) scale(1)', 200);
+                    
+                    if (score >= 10) {
+                        document.getElementById('mensajeVictoria').style.display = 'block';
+                        gameActive = false;
+                        clearInterval(gameInterval);
+                        clearInterval(bombInterval);
+                        playSound('magic');
+                    }
+                }
+                
+                if (pos > gameArea.offsetHeight) {
+                    cat.remove();
+                    clearInterval(fall);
+                }
+            }, 20);
+        }
+
+        function createBomb() {
+            if (!gameActive || gamePaused) return;
+            
+            const bomb = document.createElement('div');
+            bomb.className = 'bomb-item';
+            bomb.innerText = '💣';
+            bomb.style.left = Math.random() * 80 + 10 + '%';
+            bomb.style.top = '-50px';
+            bomb.style.position = 'absolute';
+            bomb.style.fontSize = '45px';
+            bomb.style.zIndex = '10';
+            bomb.style.animation = 'pulseTitle 0.5s infinite';
+            gameArea.appendChild(bomb);
+            
+            let pos = -50;
+            const speed = 4 + Math.random();
+            
+            const fall = setInterval(() => {
+                if (!gameActive) { clearInterval(fall); bomb.remove(); return; }
+                if (gamePaused) return;
+                
+                pos += speed;
+                bomb.style.top = pos + 'px';
+                
+                const bombRect = bomb.getBoundingClientRect();
+                const basketRect = basket.getBoundingClientRect();
+                
+                if (bombRect.bottom >= basketRect.top && bombRect.top <= basketRect.bottom &&
+                    bombRect.right >= basketRect.left && bombRect.left <= basketRect.right) {
+                    vidas--;
+                    bombHits++;
+                    document.getElementById('bombHits').innerText = bombHits;
+                    document.getElementById('vidas').innerText = '❤️'.repeat(vidas) + '🖤'.repeat(3-vidas);
+                    bomb.remove();
+                    clearInterval(fall);
+                    
+                    // Efecto de daño
+                    gameArea.style.boxShadow = 'inset 0 0 100px rgba(255,0,0,0.8)';
+                    setTimeout(() => gameArea.style.boxShadow = 'inset 0 0 50px rgba(255,0,102,0.2)', 500);
+                    
+                    if (vidas <= 0) {
+                        gameActive = false;
+                        alert('💔 ¡Game Over! Pero mi amor por ti es infinito. Intenta de nuevo 💕');
+                        reiniciarJuego();
+                    }
+                }
+                
+                if (pos > gameArea.offsetHeight) {
+                    bomb.remove();
+                    clearInterval(fall);
+                }
+            }, 20);
+        }
+    </script>
+</body>
+</html>
